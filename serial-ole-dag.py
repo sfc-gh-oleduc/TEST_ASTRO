@@ -17,7 +17,7 @@ with DAG(
     # Task 1: First step: Print the START message
     start_task = BashOperator(
         task_id="start_task",
-        bash_command="echo 'Starting the serial process...'",
+        bash_command="echo 'Starting the SERIAL process...'",
     )
 
     # Task 2: Second serial step that will run after start_task.
